@@ -1,0 +1,8 @@
+2009: committed 387%, drawn 217% of Tier 1 + allowance
+2026: committed 616%, drawn 307% of Tier 1 + allowance
+
+Savings institutions in the cross-section: 242
+Highest committed_pct_t1_allll: THIRD FS&LA OF CLEVELAND (616%)
+Highest drawn_pct_t1_allll: THIRD FS&LA OF CLEVELAND (307%)
+
+Over $3bn in assets: 22. First Third Fs&La Of Cleveland 616%, next Union Savings Bank 198% (32% of Third Federal)

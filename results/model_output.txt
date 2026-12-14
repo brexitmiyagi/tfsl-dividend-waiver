@@ -1,0 +1,116 @@
+=== 1. Loss model calibrated to Third Federal 2008-12 ===
+Reported HELOC share at current CLTV >= 80%: 5.55 %
+
+shape=normal: calibrated sd 19.5; uncalibrated model on 2009 book = 8.67% vs actual 8.49% -> PD multiplier 0.98
+scenario | book >=80 | >=90 | >=100 | loss $m | loss %
+today, no shock | 333 | 109 | 28 | 51 | 0.90
+half 2006-12 | 914 | 458 | 203 | 103 | 1.84
+repeat 2006-12 | 1890 | 1322 | 891 | 250 | 4.46
+DFAST 2026 -30% all states | 2047 | 1358 | 819 | 248 | 4.42
+
+shape=lognormal: calibrated sd 17.5; uncalibrated model on 2009 book = 8.30% vs actual 8.49% -> PD multiplier 1.02
+scenario | book >=80 | >=90 | >=100 | loss $m | loss %
+today, no shock | 326 | 156 | 74 | 61 | 1.08
+half 2006-12 | 740 | 411 | 224 | 103 | 1.84
+repeat 2006-12 | 1641 | 1122 | 752 | 228 | 4.06
+DFAST 2026 -30% all states | 1658 | 1067 | 665 | 215 | 3.83
+
+shape=student_t4: calibrated sd 21.6; uncalibrated model on 2009 book = 8.66% vs actual 8.49% -> PD multiplier 0.98
+scenario | book >=80 | >=90 | >=100 | loss $m | loss %
+today, no shock | 327 | 159 | 83 | 59 | 1.06
+half 2006-12 | 800 | 423 | 227 | 102 | 1.81
+repeat 2006-12 | 1833 | 1265 | 844 | 241 | 4.29
+DFAST 2026 -30% all states | 1922 | 1192 | 703 | 224 | 3.99
+
+Check vs Fed DFAST 2026 severely adverse (big banks, 9 quarters, house prices -30%): junior liens and HELOCs loss rate 3.2%
+Repeat-2006-12 loss across shapes: 228 to 250 $m (spread 23)
+
+=== 3. Bottom-up NII (period-end balances and yields, FY2026 10-K) ===
+Spot annualized interest income 896.4, expense 504.3, NII 392.1 $m
+Compare: Q4 FY26 actual x4 = 347.7; management 10-K base NII next 12m = 395.2; FY26 actual 321.8
+  CDs repricing: -45.2
+  Borrowings repricing: -18.0
+  HELOCs at prime: +23.0
+  ARM resets: +13.0
+  Home equity growth, funded at CD rate: +5.8
+FY2027 NII base 370.6 $m
+Sensitivity of FY27 NII to CD renewal rate: 4.00% -> 387, 4.30% -> 371, 4.60% -> 354
+Sensitivity to prime path: +0.00pp -> 348, +0.25pp -> 359, +0.50pp -> 371, +0.75pp -> 382
+
+=== 4. Three-year P&L and coverage ===
+BASE: FY | NII | expense | provision | NI | EPS | NI/public dividend
+2027 | 371 | 229 | 8 | 127.8 | 0.456 | 1.89x
+2028 | 378 | 236 | 8 | 128.0 | 0.457 | 1.89x
+2029 | 385 | 243 | 9 | 128.1 | 0.457 | 1.89x
+STRESS (repeat 2006-12, calibrated): FY | NII | expense | provision | NI | EPS | NI/public dividend
+2027 | 371 | 229 | 83 | 69.2 | 0.247 | 1.02x
+2028 | 332 | 236 | 109 | 14.0 | 0.050 | 0.21x
+2029 | 332 | 243 | 84 | 27.8 | 0.099 | 0.41x
+SEVERE (own 8.49% history on today's book): FY | NII | expense | provision | NI | EPS | NI/public dividend
+2027 | 371 | 229 | 151 | 16.1 | 0.058 | 0.24x
+2028 | 332 | 236 | 199 | -56.7 | -0.202 | -0.84x
+2029 | 332 | 243 | 152 | -25.3 | -0.090 | -0.37x
+
+=== 5. Association Tier 1 leverage after stress (5% = well capitalized) ===
+Base, $65m/yr upstream (FY26 level): FY2027 10.27%, FY2028 10.62%, FY2029 10.97%
+Stress, upstream stops after FY27: FY2027 9.94%, FY2028 10.02%, FY2029 10.17%
+Severe, upstream stops after FY27: FY2027 9.65%, FY2028 9.33%, FY2029 9.19%
+Starting leverage 9.92% on ~18,015 $m average assets
+
+=== 6. Housing base rates, FHFA state HPI 1975-2026 ===
+FLSTHPI: 2-year windows with a fall >=10%: 16 of 199 (8.0%); >=5%: 10.1%
+   two-quarter dip onset 1981-10-01: worst level in next 2y -0.2%
+   two-quarter dip onset 1994-04-01: worst level in next 2y +0.0%
+   two-quarter dip onset 2007-04-01: worst level in next 2y -29.4%
+   two-quarter dip onset 2026-07-01: worst level in next 2y +0.0% (in progress)
+CASTHPI: 2-year windows with a fall >=10%: 12 of 199 (6.0%); >=5%: 14.1%
+   two-quarter dip onset 1991-01-01: worst level in next 2y -4.1%
+   two-quarter dip onset 2007-01-01: worst level in next 2y -30.5%
+   two-quarter dip onset 2022-10-01: worst level in next 2y -0.3%
+   two-quarter dip onset 2026-07-01: worst level in next 2y +0.0% (in progress)
+Read: of 6 completed two-quarter-dip onsets in FL and CA since 1975, 2 became major declines (2007). 2026 Q3 is a new onset in both.
+
+=== 7. Scenario EV, 12 months ===
+Base, spread unchanged | 0.54 | $14.21 | $1.27 | +8.9%
+Rule final, spread to 25th pct 3.29pp | 0.15 | $15.58 | $1.27 | +18.6%
+10-yr +100bp, same spread | 0.12 | $12.78 | $1.27 | -1.1%
+Housing stress, dividend kept, spread 5.65pp | 0.15 | $12.08 | $1.27 | -6.0%
+Waiver objection: $0.24 dividend, price to 1.0x book (reference) | 0.04 | $7.16 | $0.24 | -48.0%
+Expected 12m total return 4.7%; probability-weighted price (target) $13.64
+Spread 4.08pp / 51% = 8.0% a year: UPPER BOUND on implied suspension odds (spread also pays for duration, liquidity, governance)
+
+=== 8. What the waiver is worth to public holders ===
+  PV of waiver-funded excess $0.81/yr for 5y at 9%: $3.17
+  PV of waiver-funded excess $0.81/yr for 5y at 11%: $3.01
+  PV of waiver-funded excess $0.81/yr for 10y at 9%: $5.23
+  PV of waiver-funded excess $0.81/yr for 10y at 11%: $4.79
+  PV of waiver-funded excess $0.81/yr for 20y at 9%: $7.43
+  PV of waiver-funded excess $0.81/yr for 20y at 11%: $6.48
+
+=== 9. Second-step conversion value to current public holders ===
+Public ownership 19.00% (12 CFR 239.8(d)(5): waived dividends not considered in the exchange ratio for grandfathered MHCs)
+  appraisal at 0.70x pro forma book: market value $3,161m, exchange ratio 1.127 new $10 shares, worth $11.27 at $10; if it then trades at 0.85x pro forma book: $13.69 per current public share
+  appraisal at 0.70x pro forma book: market value $3,161m, exchange ratio 1.127 new $10 shares, worth $11.27 at $10; if it then trades at 1.00x pro forma book: $16.11 per current public share
+  appraisal at 0.80x pro forma book: market value $4,398m, exchange ratio 1.569 new $10 shares, worth $15.69 at $10; if it then trades at 0.85x pro forma book: $16.67 per current public share
+  appraisal at 0.80x pro forma book: market value $4,398m, exchange ratio 1.569 new $10 shares, worth $15.69 at $10; if it then trades at 1.00x pro forma book: $19.61 per current public share
+  appraisal at 0.90x pro forma book: market value $6,324m, exchange ratio 2.255 new $10 shares, worth $22.55 at $10; if it then trades at 0.85x pro forma book: $21.30 per current public share
+  appraisal at 0.90x pro forma book: market value $6,324m, exchange ratio 2.255 new $10 shares, worth $22.55 at $10; if it then trades at 1.00x pro forma book: $25.06 per current public share
+  Read against $14.21 today, and note the post-conversion dividend would be set on earnings, not waived.
+
+=== 10. Liquidity stress, quarterly ($m) ===
+moderate (uninsured 25% out over 2q, CD non-renewal 10%/q, HELOC utilization to 2009 x0.25): Q1: out 291, cumulative 291, headroom 2274 | Q2: out 291, cumulative 583, headroom 1982 | Q3: out 184, cumulative 767, headroom 1798 | Q4: out 184, cumulative 951, headroom 1614
+severe (uninsured 60% out over 2q, CD non-renewal 20%/q, HELOC utilization to 2009 x1.0): Q1: out 731, cumulative 731, headroom 1834 | Q2: out 731, cumulative 1462, headroom 1103 | Q3: out 474, cumulative 1936, headroom 629 | Q4: out 474, cumulative 2410, headroom 155
+
+=== 11. Rating grid, buy price, fully converted value ===
+Hurdle 8.86%
+house 5%: 8.4 | 7.3 | 6.2 | 5.0 | 2.7 | -0.1
+house 10%: 7.7 | 6.5 | 5.4 | 4.3 | 2.0 | -0.9
+house 15%: 6.9 | 5.8 | 4.7 | 3.5 | 1.2 | -1.6
+house 20%: 6.2 | 5.0 | 3.9 | 2.8 | 0.5 | -2.3
+house 25%: 5.4 | 4.3 | 3.2 | 2.0 | -0.3 | -3.1
+central: EV 4.7% target 13.64
+buy price at house 15% obj 4%: 12.89
+buy price at house 10% obj 2%: 13.35
+Sell MHC stake at $14.21: proceeds $3,163m, equity $5,169m, fully converted book $18.44, P/FCBV 0.77x
+FY2026 actual: pro forma ROE 3.86%, peer line 0.51x, fair price $9.40, gap to price $4.81
+FY2027 base: pro forma ROE 4.39%, peer line 0.55x, fair price $10.22, gap to price $3.99

@@ -1,0 +1,16 @@
+WSFS  P/B 1.37  ROE 12.8%
+PFS   P/B 0.88  ROE 10.8%
+NWBI  P/B 1.02  ROE 10.6%
+WAFD  P/B 0.60  ROE 8.5%
+DCOM  P/B 0.97  ROE 9.4%
+CFFN  P/B 0.90  ROE 8.6%
+TRST  P/B 1.34  ROE 10.5%
+KRNY  P/B 0.68  ROE 4.9%
+FSBW  P/B 0.92  ROE 8.7%
+WSBF  P/B 0.87  ROE 8.2%
+WNEB  P/B 1.00  ROE 8.1%
+
+P/B = 0.182 + 0.0848 x ROE, R-squared 0.53
+P/TBV = 0.137 + 0.0913 x ROTCE, R-squared 0.79
+
+TFSL fully converted: P/FCBV 0.77x vs peer line 0.51x at 3.86% ROE (+51%)
